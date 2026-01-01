@@ -1,0 +1,15 @@
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+.App {
+  display: flex;
+  min-height: 100vh;
+  align-items: stretch; /* children will stretch to the container height */
+}
